@@ -1,8 +1,8 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Vishy003/Vishy003/main/f9f079be-dc9f-4bbb-96f5-57a62fa89fe0.png" alt="Banner" width="100%" />
-</p>
+# Hi 👋, I'm Vishakha
 
-<h1 align="center">Hi 👋, I'm Vishakha</h1>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Vishy003/Vishy003/main/f9f079be-dc9f-4bbb-96f5-57a62fa89fe0.png" alt="Banner" width="70%" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2000&pause=500&color=FF5733&center=true&vCenter=true&repeat=true&width=600&lines=I'm+a+Full+Stack+Web+Developer" alt="Typing SVG" />
