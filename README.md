@@ -7,9 +7,6 @@
 </p>
 
 
-
-![0](https://github.com/user-attachments/assets/748b93a8-d8e3-4b5c-a20e-5ae5c01cc65b)
-
 🔭 I’m currently working on AI 🤖, Algorithms 📘, and Advanced Programming & Problem Solving (APPS) 💻.<br>
 🤝 I’m looking to collaborate on AI 🤖, ML 📊, DL 🧠, Data Science 📈, open-source 🌍, and tech writing ✍️.<br>
 🌱 Focused on: Algorithms, APPS, AI, ML, and Data Science 📊.<br>
