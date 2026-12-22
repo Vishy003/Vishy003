@@ -1,25 +1,3 @@
-# Vishakha’s Project Studio
-
-*Embedded systems · Data experiments · Web applications*
-
-## On the workbench
-
-**[Recording Glasses](https://github.com/Vishy003/CS244P-Recording-Glasses)** · A wearable camera prototype with ESP32-S3 firmware, a local MQTT server, and Grafana monitoring.
-
-`ESP32-S3 firmware` → `MQTT server` → `Grafana`
-
-## Project index
-
-| Explore | Projects |
-| :--- | :--- |
-| **Data & ML** | [Twitter Sentiment Analysis](https://github.com/Vishy003/Project-2-Twitter-Sentiment-Analysis) · A notebook exploring sentiment in tweets. |
-| **Web** | [Portfolio](https://github.com/Vishy003/Portfolio) · My personal site project. |
-| **Applications** | [Cinema Ticket Booking](https://github.com/Vishy003/Cinema-Ticket-Booking-Application) · A ticket-booking application. |
-
-[Browse public repositories ↗](https://github.com/Vishy003?tab=repositories&type=public)
-
----
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/Vishy003/Vishy003/main/f9f079be-dc9f-4bbb-96f5-57a62fa89fe0.png" alt="Banner" width="70%" />
 </p>
