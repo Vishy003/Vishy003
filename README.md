@@ -6,11 +6,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2000&pause=500&color=FF5733&center=true&vCenter=true&repeat=true&width=600&lines=I'm+a+Full+Stack+Web+Developer" alt="Typing SVG" />
 </p>
 
-🔭 I’m currently working on AI 🤖, Algorithms 📘, and Advanced Programming & Problem Solving (APPS) 💻.<br>
-🤝 I’m looking to collaborate on AI 🤖, ML 📊, DL 🧠, Data Science 📈, open-source 🌍, and tech writing ✍️.<br>
-🌱 Focused on: Algorithms, APPS, AI, ML, and Data Science 📊.<br>
-💬 Ask me about: Machine Learning 📊, Deep Learning 🏆, and Business Intelligence 📈.<br>
-⚡ Fun fact: I play the electronic keyboard 🎹 and love music 🎶.
+### 🌹 The Midnight Dossier
+
+🌙 **Current mission** · Building full-stack apps, experimenting with AI, and getting hardware to talk to dashboards.<br>
+🗝️ **Specialties** · Algorithms, operating systems, and embedded systems.<br>
+🤝 **Seeking allies** · Open to AI and data projects, open-source collaborations, and technical writing.<br>
+💬 **Ask me about** · Machine learning, deep learning, and business intelligence.<br>
+🎹 **Cover identity** · Electronic keyboard player. Every mission needs a soundtrack.
 
 
 
