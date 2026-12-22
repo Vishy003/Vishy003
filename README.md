@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&duration=2000&pause=500&color=FF5733&center=true&vCenter=true&repeat=true&width=600&lines=I'm+a+Full+Stack+Web+Developer" alt="Typing SVG" />
+  <img src="https://raw.githubusercontent.com/Vishy003/Vishy003/main/typewriter-gradient.svg" alt="I'm a Full Stack Web Developer" />
 </p>
 
 ### 🌹 The Midnight Dossier
